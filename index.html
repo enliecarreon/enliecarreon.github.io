@@ -1,0 +1,1097 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enlie Carreon</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Gevenlie (Enlie) Carreon: Executive Assistant, Chief of Staff and Operations Manager for CEOs and founders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&display=swap">
+<style>
+@font-face{font-family:"Faustine";src:url("assets/Faustine.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Faustine Lower";src:url("assets/FaustineLowerSwashes.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Faustine Swash";src:url("assets/FaustineUpperSwashes.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Cooper Hewitt";src:url("assets/cooper-hewitt-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cooper Hewitt";src:url("assets/cooper-hewitt-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Cooper Hewitt";src:url("assets/cooper-hewitt-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+
+/* Layout: a kraft-paper letter. Signature hero, then stationery cards (notes, case files, stamps) down one column grid. */
+:root{
+  --kraft:#d9c3a6;        /* page: kraft paper */
+  --kraft-deep:#c9b08f;   /* folds, rules on kraft */
+  --paper:#f3e9da;        /* note cards */
+  --paper-2:#ebdcc6;      /* card insets */
+  --ink:#1f1b18;          /* text */
+  --ink-soft:#4a413a;     /* secondary text */
+  --red:#c10c13;          /* signature red */
+  --red-dark:#8f080e;
+  --script:"Faustine","Brush Script MT",cursive;
+  --swash:"Faustine Swash","Faustine","Brush Script MT",cursive;
+  --label:"Cooper Hewitt","Montserrat","Helvetica Neue",Arial,sans-serif;
+  --body:"Open Sans","Helvetica Neue",Arial,sans-serif;
+  --wrap:1120px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{
+  background-color:var(--kraft);
+  background-image:url("assets/paper.jpg");background-size:712px auto;background-blend-mode:overlay;
+  color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;margin:0;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--kraft)}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit}
+a{color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:32px}
+.label{font-family:var(--label);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--ink-soft)}
+.script-title{font-family:var(--script);color:var(--red);font-weight:400;font-size:clamp(3.6rem,15vw,11.5rem);line-height:1.15;margin:0 0 6px;letter-spacing:0}
+.sec-head{display:grid;gap:10px;margin-bottom:36px}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:1.05rem}
+h2,h3{text-wrap:balance}
+h3{font-family:var(--label);font-weight:700;font-size:1.15rem;margin:0;letter-spacing:.01em}
+.rule{height:2px;background:var(--red);border-radius:2px;transform:rotate(-.6deg);opacity:.85}
+
+/* paper grain on cards */
+.stats,.pain,.file,.core div,.shot span,.msg,.edu,.tools,.disc,.letter,.chips li,.tab{background-image:url("assets/paper.jpg");background-size:712px auto;background-blend-mode:soft-light}
+
+
+/* stationery details */
+.script-title{position:relative;display:inline-block;justify-self:start;padding-bottom:.06em;margin:0 0 .05em -.06em;white-space:nowrap;max-width:100%}
+@media (max-width:620px){.script-title{white-space:normal;font-size:4.4rem}}
+.script-title .swash-after{margin-left:-.3em}
+.script-title .swash-end{font-family:"Faustine Lower","Faustine",cursive}
+.sec-head{max-width:none}
+.sec-head p{max-width:680px}
+.script-title{isolation:isolate}
+.script-title .brush{position:absolute;left:3%;right:-6%;bottom:.16em;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'%3E%3Cpath d='M3 10 C 70 4, 150 9, 297 3' fill='none' stroke='%23c10c13' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M20 12 C 90 8, 180 11, 270 7' fill='none' stroke='%23c10c13' stroke-width='1.2' stroke-linecap='round' opacity='.6'/%3E%3C/svg%3E") no-repeat center/100% 12px;opacity:.9;z-index:-1;pointer-events:none}
+.script-title .swash-end,.script-title .swash-after{position:relative}
+.headline em{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 16' preserveAspectRatio='none'%3E%3Cpath d='M2 11 C 50 5, 120 13, 198 6 M12 14 C 70 9, 140 14, 190 10' fill='none' stroke='%23c10c13' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left bottom/100% .32em;padding-bottom:.08em}
+.divider{height:40px;max-width:var(--wrap);margin:6px auto;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 40'%3E%3Cg fill='none' stroke='%23c10c13' stroke-width='2.2' stroke-linecap='round' stroke-dasharray='26 4 9 3'%3E%3Cpath d='M0 8 q 15 -7 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0'/%3E%3Cpath d='M0 20 q 15 -7 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0'/%3E%3Cpath d='M0 32 q 15 -7 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0 t 30 0'/%3E%3C/g%3E%3C/svg%3E") repeat-x left center/240px 40px;opacity:.55;-webkit-mask:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+.file{position:relative}
+.file::before{content:"";position:absolute;top:-22px;left:28px;width:22px;height:62px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 80'%3E%3Cpath d='M10 70 V14 a7 7 0 0 1 14 0 v50 a10 10 0 0 1 -20 0 V22' fill='none' stroke='%237d746b' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;transform:rotate(-8deg);z-index:2}
+.solved{position:absolute;right:26px;bottom:22px;border:3px double var(--red);color:var(--red);font-family:var(--label);font-weight:700;letter-spacing:.2em;font-size:.8rem;padding:6px 12px;transform:rotate(-9deg);opacity:.75;border-radius:4px;pointer-events:none;-webkit-mask:url("assets/paper.jpg") center/300px;mask:url("assets/paper.jpg") center/300px}
+.msg{position:relative}
+.msg:nth-child(3n+1){transform:rotate(-.7deg)}.msg:nth-child(3n+2){transform:rotate(.5deg)}
+.shot{padding:10px 10px 0;background-color:#f7f0e4}
+.shot img{border-radius:2px}
+.gallery .shot span{font-family:var(--label);color:var(--red);font-size:1.05rem;font-weight:700;line-height:1.25;padding:12px 6px 14px;background:none}
+.shot:nth-child(odd){transform:rotate(-.8deg)}.shot:nth-child(even){transform:rotate(.7deg)}
+.shot:hover{transform:translateY(-4px) rotate(0)}
+.gallery{gap:26px 22px}
+.letter{border:10px solid transparent;border-image:repeating-linear-gradient(-45deg,var(--red) 0 14px,var(--paper) 14px 22px,var(--ink) 22px 36px,var(--paper) 36px 44px) 10}
+.par-avion{display:inline-block;font-family:var(--label);font-weight:700;font-size:.68rem;letter-spacing:.18em;color:var(--red);border:1.5px solid var(--red);padding:3px 8px;border-radius:3px;transform:rotate(-3deg);justify-self:start}
+.about{position:relative}
+.about::before{content:"";position:absolute;right:-2%;top:-30px;width:220px;height:300px;background:url("assets/thumbprint.png") no-repeat center/contain;opacity:.07;transform:rotate(14deg);pointer-events:none}
+.stats{position:relative}
+.stats::after{content:"";position:absolute;right:-14px;top:-16px;width:64px;height:20px;transform:rotate(18deg);background:rgba(243,233,218,.7);border:1px solid rgba(201,176,143,.6)}
+.core div{border-top:3px solid var(--red)}
+@media (max-width:620px){.shot,.msg{transform:none!important}.about::before{width:140px;height:200px}}
+
+/* buttons */
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font-family:var(--label);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;text-decoration:none;
+  display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;border:2px solid var(--red);cursor:pointer;transition:transform .15s,background .15s,color .15s}
+.btn-red{background:var(--red);color:#fff8f0}
+.btn-red:hover{background:var(--red-dark);border-color:var(--red-dark)}
+.btn-line{background:transparent;color:var(--red)}
+.btn-line:hover{background:var(--red);color:#fff8f0}
+.btn:active{transform:translateY(1px)}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--kraft) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--kraft-deep)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo img{height:46px;width:auto;transform:rotate(-6deg)}
+.mono{font-family:var(--script);color:var(--red);font-size:2.4rem;text-decoration:none;line-height:1}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{font-family:var(--label);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:.74rem;color:var(--ink);text-decoration:none}
+.nav ul a:hover{color:var(--red)}
+.nav .btn{padding:10px 16px}
+@media (max-width:860px){.nav ul{display:none}}
+
+/* hero */
+.hero{padding-block:48px 64px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.75fr 1fr;gap:40px;align-items:center}
+.stamp{width:min(200px,40vw);transform:rotate(-8deg);margin-bottom:-24px;opacity:.92;position:relative;z-index:1}
+.sig{position:relative;margin:0}
+.sig .lockup{width:130.6%;height:auto;max-width:none;position:relative;z-index:0;margin-top:calc(-10px - 7.8%)}
+.roles{position:relative;z-index:1}
+@media (max-width:860px){.sig .lockup{width:103.7%;margin-left:-2%;margin-top:-6%}}
+.sig-line{height:1px;background:var(--ink);opacity:.7;margin-top:18px}
+.nick{margin-top:12px;font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;color:var(--ink-soft)}
+.roles{border-left:1px solid var(--ink);padding-left:28px;display:grid;gap:22px}
+.roles ul{list-style:none;margin:0;padding:0;font-family:var(--label);font-weight:400;font-size:clamp(1.05rem,1.9vw,1.4rem);letter-spacing:.18em;text-transform:uppercase;line-height:1.35}
+.headline{margin-top:10px!important;font-family:var(--label);font-weight:700;font-size:clamp(1.9rem,3.6vw,2.6rem);line-height:1.1;margin:0;max-width:16ch}
+.headline em{font-style:normal;color:var(--red)}
+.sub{font-size:1.08rem;color:var(--ink-soft);margin:0;max-width:52ch}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.roles{border-left:0;border-top:1px solid var(--ink);padding:24px 0 0}}
+
+/* results */
+.results{padding-block:0 8px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--paper);border-radius:6px;box-shadow:0 1px 0 var(--kraft-deep),0 18px 40px -28px rgba(60,35,10,.55)}
+.stat{padding:26px 22px;display:grid;gap:6px;align-content:start}
+.stat+.stat{border-left:1px dashed var(--kraft-deep)}
+.stat b{font-family:var(--label);font-weight:700;font-size:clamp(2.2rem,4.4vw,3rem);line-height:1;color:var(--red);font-variant-numeric:tabular-nums}
+.stat span{font-size:.92rem;color:var(--ink-soft);line-height:1.45}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px dashed var(--kraft-deep)}}
+
+/* pain points */
+.pains{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.pain{background:var(--paper);border-radius:6px;padding:24px 22px 18px;display:grid;gap:14px;align-content:start;position:relative;box-shadow:0 14px 30px -24px rgba(60,35,10,.6)}
+.pain::before{content:"";position:absolute;top:-9px;left:50%;width:84px;height:20px;transform:translateX(-50%) rotate(-2deg);background:rgba(243,233,218,.65);border:1px solid rgba(201,176,143,.6)}
+.pain q{font-family:var(--label);font-weight:700;font-size:1.22rem;line-height:1.25;quotes:"\201C" "\201D"}
+.pain q::before,.pain q::after{color:var(--red)}
+.pain .toggle{justify-self:start;background:none;border:0;padding:4px 0;font-family:var(--label);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;color:var(--red);cursor:pointer;display:flex;gap:8px;align-items:center}
+.pain .toggle i{display:inline-block;transition:transform .2s;font-style:normal}
+.pain[data-open="true"] .toggle i{transform:rotate(45deg)}
+.pain .fix{display:grid;gap:10px;border-top:1px dashed var(--kraft-deep);padding-top:14px}
+.pain .fix p{margin:0;font-size:.95rem}
+.pain .fix .proof{background:var(--paper-2);border-left:3px solid var(--red);padding:10px 12px;font-size:.88rem;color:var(--ink-soft);border-radius:0 4px 4px 0}
+
+/* case files */
+.cases{display:grid;grid-template-columns:260px 1fr;gap:0;align-items:start}
+.cases>*{min-width:0}
+.tabs{display:grid;gap:6px;padding-top:12px}
+.tab{text-align:left;background:var(--paper-2);border:0;border-radius:6px 0 0 6px;padding:14px 18px;cursor:pointer;font-family:var(--label);font-weight:700;font-size:.95rem;color:var(--ink-soft);display:grid;gap:2px;transition:background .15s,color .15s}
+.tab small{font-family:var(--body);font-weight:400;font-size:.78rem}
+.tab[aria-selected="true"]{background:var(--paper);color:var(--ink);box-shadow:-3px 0 0 var(--red) inset}
+.tab:hover{color:var(--ink)}
+.file{background:var(--paper);border-radius:6px;padding:34px 36px 70px;min-height:380px;box-shadow:0 18px 40px -28px rgba(60,35,10,.55);min-width:0}
+.file .meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin:6px 0 22px}
+.file h3{font-size:clamp(1.4rem,2.6vw,1.8rem)}
+.steps{display:grid;gap:18px;margin:0;padding:0;list-style:none}
+.steps li{display:grid;grid-template-columns:120px 1fr;gap:16px}
+.steps .label{color:var(--red);padding-top:3px}
+.steps p{margin:0}
+.big-result{font-family:var(--label);font-weight:700;color:var(--red)}
+@media (max-width:820px){.cases{grid-template-columns:1fr}.tabs{display:flex;overflow-x:auto;padding:0 0 0;gap:6px;scrollbar-width:thin}.tab{border-radius:6px 6px 0 0;flex:0 0 auto}.tab[aria-selected="true"]{box-shadow:0 -3px 0 var(--red) inset}.file{border-top-left-radius:0;padding:24px 20px}.steps li{grid-template-columns:1fr;gap:4px}}
+
+/* hats */
+.hats{display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
+.core{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.core div{background:var(--paper);border-radius:6px;padding:22px;display:grid;gap:8px;align-content:start}
+.core p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.extra{border:2px dashed var(--red);border-radius:8px;padding:24px;display:grid;gap:16px;align-content:start}
+.extra p{margin:0;color:var(--ink-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{background:var(--paper);border-radius:999px;padding:7px 14px;font-size:.86rem;font-weight:600}
+@media (max-width:860px){.hats{grid-template-columns:1fr}}
+@media (max-width:520px){.core{grid-template-columns:1fr}}
+
+/* work */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.shot{border:0;padding:0;background:var(--paper);border-radius:6px;overflow:hidden;cursor:zoom-in;text-align:left;display:grid;box-shadow:0 14px 30px -24px rgba(60,35,10,.6);transition:transform .2s}
+.shot:hover{transform:translateY(-3px) rotate(-.4deg)}
+.shot img{aspect-ratio:16/9;object-fit:cover;width:100%;height:auto}
+.shot span{padding:10px 14px;font-size:.84rem;font-weight:600}
+dialog{border:0;padding:0;background:transparent;max-width:min(1200px,94vw)}
+dialog::backdrop{background:rgba(31,27,24,.82)}
+dialog img{border-radius:6px;max-height:84vh;width:auto;margin:0 auto}
+dialog form{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px;color:#f3e9da}
+dialog button{background:var(--paper);color:var(--ink);border:0;border-radius:999px;padding:8px 16px;font-family:var(--label);font-weight:700;cursor:pointer}
+
+/* testimonials */
+.wall{columns:3 280px;column-gap:16px}
+.msg{break-inside:avoid;background:var(--paper);border-radius:6px;padding:16px 18px;margin:0 0 16px;display:grid;grid-template-columns:40px 1fr;gap:12px;box-shadow:0 14px 30px -26px rgba(60,35,10,.6)}
+.avatar{width:40px;height:40px;border-radius:6px;background:var(--red);color:#fff8f0;display:grid;place-items:center;font-family:var(--label);font-weight:700}
+.msg b{font-weight:700;font-size:.95rem}
+.msg p{margin:2px 0 0;font-size:.97rem}
+.msg.big p{font-size:1.18rem}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start}
+.about blockquote{margin:0 0 .6em;padding:0 0 .3em .1em;color:var(--red);line-height:1.05;position:relative}
+.about blockquote .q-a{font-family:var(--label);font-weight:700;font-size:clamp(1.6rem,2.8vw,2.2rem);text-transform:uppercase;letter-spacing:.04em;color:var(--ink);display:block;width:fit-content}
+.about blockquote .q-b{display:block;width:fit-content;font-family:var(--script);font-size:clamp(3.6rem,7.5vw,5.8rem);line-height:1;margin:-.1em 0 .12em}
+.about blockquote .q-c{display:block;width:fit-content;font-family:var(--script);font-size:clamp(4.4rem,10vw,7.5rem);line-height:.9;margin-top:-.15em}
+.about .text{display:grid;gap:14px;max-width:62ch}
+.about .text p{margin:0}
+.about .hi{font-family:var(--label);font-weight:700;font-size:1.5rem}
+.edu{background:var(--paper);border-radius:6px;padding:18px 20px;display:grid;gap:10px;margin-top:22px}
+.edu div{display:grid;gap:0}
+.edu small{color:var(--ink-soft)}
+@media (max-width:860px){.about{grid-template-columns:1fr;gap:24px}}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
+.timeline::before{content:"";position:absolute;left:190px;top:6px;bottom:6px;width:2px;background:var(--red);opacity:.5}
+.timeline li{display:grid;grid-template-columns:190px 1fr;gap:0;padding:0 0 26px}
+.timeline .when{font-family:var(--label);font-weight:600;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);padding:2px 24px 0 0;font-variant-numeric:tabular-nums}
+.timeline .what{position:relative;padding-left:28px;display:grid;gap:2px}
+.timeline .what::before{content:"";position:absolute;left:-6px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--kraft);border:3px solid var(--red)}
+.timeline li.now .what::before{background:var(--red)}
+.timeline .what p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.timeline .co{font-size:.9rem;color:var(--ink-soft)}
+@media (max-width:620px){.timeline::before{left:6px}.timeline li{grid-template-columns:1fr;padding-left:30px}.timeline .what{padding-left:0}.timeline .what::before{left:-30px;top:-22px}.timeline .when{padding:0 0 2px}}
+
+/* tools & setup */
+.kit{display:grid;grid-template-columns:1.5fr 1fr;gap:24px}
+.tools{background:var(--paper);border-radius:6px;padding:8px 24px;min-width:0}
+.tools dl{margin:0;display:grid}
+.tools dl div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:12px 0;border-bottom:1px dashed var(--kraft-deep)}
+.tools dl div:last-child{border-bottom:0}
+.tools dt{font-family:var(--label);font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;padding-top:2px}
+.tools dd{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.side{display:grid;gap:18px;align-content:start}
+.setup{background:var(--ink);color:var(--paper);border-radius:6px;padding:24px;display:grid;gap:14px}
+.setup .label{color:#d9c3a6}
+.setup ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.setup li{display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:.93rem}
+.setup li::before{content:"";width:10px;height:10px;border-radius:50%;background:#46b06a;margin-top:7px;box-shadow:0 0 0 4px rgba(70,176,106,.2)}
+.disc{background:var(--paper);border-radius:6px;padding:22px;display:grid;gap:10px}
+.disc .btn{justify-self:start}
+.disc p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+@media (max-width:860px){.kit{grid-template-columns:1fr}}
+@media (max-width:520px){.tools dl div{grid-template-columns:1fr;gap:2px}}
+
+/* contact */
+.contact{text-align:left}
+.letter{background:var(--paper);border-radius:6px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1.1fr 1fr;gap:40px;position:relative;box-shadow:0 24px 50px -30px rgba(60,35,10,.6)}
+.letter .stamp{position:absolute;right:18px;top:-30px;width:150px}
+.letter h2{font-family:var(--label);font-weight:700;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1;margin:0}
+.letter .lede{display:grid;gap:18px;align-content:start}
+.letter .lede p{margin:0;color:var(--ink-soft);font-size:1.05rem}
+.ways{list-style:none;margin:0;padding:0;display:grid}
+.ways li{display:grid;grid-template-columns:110px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--kraft-deep)}
+.ways li:last-child{border-bottom:0}
+.ways .label{font-size:.7rem}
+.ways a,.ways span.v{font-size:.95rem;color:var(--ink);text-decoration:none;word-break:break-word;min-width:0}
+.ways a:hover{color:var(--red)}
+.copy{background:none;border:1px solid var(--kraft-deep);border-radius:999px;padding:4px 10px;font-size:.72rem;font-family:var(--label);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);cursor:pointer}
+.copy:hover{border-color:var(--red);color:var(--red)}
+@media (max-width:860px){.letter{grid-template-columns:1fr}.letter .stamp{width:110px;top:-24px}}
+@media (max-width:440px){.ways li{grid-template-columns:1fr auto}.ways .label{grid-column:1/-1}}
+footer{padding-block:40px 56px;text-align:center;display:grid;gap:6px;justify-items:center}
+footer .foot-logo{width:150px;height:auto;transform:rotate(-6deg)}
+footer p{margin:0;font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;color:var(--ink-soft)}
+
+
+/* skills up close */
+.skills-intro{margin:-4px 0 18px;color:var(--ink-soft)}
+.skills{display:grid;grid-template-columns:1.45fr 1fr;gap:28px;align-items:start}
+.skill-list{display:grid;gap:10px}
+.skill{background:var(--paper);border-radius:6px;border-left:4px solid var(--red);box-shadow:0 14px 30px -26px rgba(60,35,10,.6);background-image:url("assets/paper.jpg");background-size:712px auto;background-blend-mode:soft-light}
+.skill summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:16px 20px}
+.skill summary::-webkit-details-marker{display:none}
+.skill .num{font-family:var(--label);font-weight:700;color:var(--red);font-size:1.5rem;letter-spacing:.02em;min-width:2ch}
+.skill h3{margin:0;font-size:1.08rem}
+.skill .tag{font-family:var(--script);color:var(--red);font-size:2.1rem;line-height:1.05;display:block;margin-top:2px}
+.skill .pm{width:30px;height:30px;border:1.5px solid var(--red);border-radius:50%;position:relative;flex:none}
+.skill .pm::before,.skill .pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.6px;background:var(--red);translate:-50% -50%;transition:rotate .2s}
+.skill .pm::after{rotate:90deg}
+.skill[open] .pm::after{rotate:0deg}
+.skill-body{padding:0 20px 18px calc(20px + 2ch + 16px);display:grid;gap:12px}
+.skill-body ul{margin:0;padding-left:1.1em;display:grid;gap:6px;font-size:.95rem}
+.skill-body li::marker{color:var(--red)}
+.proof{margin:0;padding:12px 14px;background:rgba(193,12,19,.06);border:1px dashed rgba(193,12,19,.45);border-radius:4px;font-size:.93rem}
+.proof b,.tools-line b{display:block;font-family:var(--label);text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--red);margin-bottom:3px}
+.tools-line{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.tools-line b{color:var(--ink-soft)}
+.extra .xhat{background:var(--paper);border-radius:6px;padding:14px 16px;border-top:3px solid var(--ink)}
+.extra .xhat h3{margin:0 0 4px;font-size:.98rem}
+.extra .xhat p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+@media (max-width:860px){.skills{grid-template-columns:1fr}}
+@media (max-width:520px){.skill summary{padding:14px;gap:12px}.skill-body{padding:0 14px 16px}.skill .tag{font-size:1.75rem}}
+
+/* systems: inbox + calendar */
+#systems{--c-red:#c10c13;--c-vip:#7b4b6a;--c-amber:#c98a1b;--c-blue:#3d5a80;--c-green:#5b7a4a}
+[data-c=red]{--c:var(--c-red)}[data-c=vip]{--c:var(--c-vip)}[data-c=amber]{--c:var(--c-amber)}[data-c=blue]{--c:var(--c-blue)}[data-c=green]{--c:var(--c-green)}
+.sys-tabs{display:flex;gap:8px;margin:0 0 18px}
+.sys-tabs button{background:transparent;border:1.5px solid var(--ink);border-radius:999px;padding:8px 22px;font-family:var(--label);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;cursor:pointer}
+.sys-tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.sys{display:grid;grid-template-columns:1fr 1.5fr;gap:26px;align-items:start}
+.sys[hidden]{display:none!important}
+.tips{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:t}
+.tips li{counter-increment:t;position:relative;background:var(--paper);border-radius:6px;padding:12px 14px 12px 54px;font-size:.9rem;color:var(--ink-soft);cursor:pointer;border-left:6px solid var(--c);transition:transform .15s,box-shadow .15s;background-image:url("assets/paper.jpg");background-size:712px auto;background-blend-mode:soft-light}
+.tips li::before{content:counter(t);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;font-family:var(--label);font-weight:700;display:grid;place-items:center;font-size:.9rem}
+.tips li b{display:block;color:var(--ink);font-family:var(--label);font-size:1rem;margin-bottom:2px}
+.tips li:hover,.tips li.on{transform:translateX(4px);box-shadow:0 10px 24px -18px rgba(60,35,10,.7)}
+.mock{background:#fbf7f0;border-radius:10px;box-shadow:0 24px 50px -30px rgba(60,35,10,.7);overflow:hidden;border:1px solid rgba(31,27,24,.12)}
+.mock-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#efe5d6;border-bottom:1px solid rgba(31,27,24,.1)}
+.mock-bar span{width:10px;height:10px;border-radius:50%;background:#d6c4ad}
+.mock-bar em{font-style:normal;margin-left:8px;font-family:var(--label);font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.brief{margin:12px;padding:10px 12px;border-radius:6px;background:rgba(91,122,74,.12);font-size:.82rem;color:var(--ink-soft)}
+.brief b{color:var(--c-green);font-family:var(--label);text-transform:uppercase;letter-spacing:.1em;font-size:.72rem;margin-right:6px}
+.inbox ul{list-style:none;margin:0;padding:0 0 6px}
+.inbox li{display:grid;grid-template-columns:6px 120px 1fr auto 44px;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid rgba(31,27,24,.07);font-size:.85rem;transition:opacity .2s,background .2s}
+.inbox li i{width:6px;height:26px;border-radius:3px;background:var(--c)}
+.inbox .who{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.inbox .sub{color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.inbox .tg{background:var(--c);color:#fff;border-radius:999px;padding:3px 9px;font-size:.68rem;font-weight:700;font-family:var(--label);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.inbox time{color:var(--ink-soft);font-size:.75rem;text-align:right}
+.cal-scroll{overflow-x:auto}
+.cal-grid{display:grid;grid-template-columns:28px repeat(5,1fr);min-width:560px;padding:10px 12px 14px;gap:6px;--h:34px}
+.hrs{display:grid;grid-template-rows:repeat(10,var(--h));padding-top:26px;font-size:.68rem;color:var(--ink-soft);font-family:var(--label)}
+.day{position:relative;height:calc(var(--h)*10 + 26px);background:repeating-linear-gradient(to bottom,transparent 0 calc(var(--h) - 1px),rgba(31,27,24,.07) calc(var(--h) - 1px) var(--h));background-position:0 26px;background-repeat:no-repeat;background-size:100% calc(var(--h)*10)}
+.day h4{margin:0;height:26px;font-family:var(--label);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;text-align:center}
+.ev{position:absolute;left:2px;right:2px;top:calc(26px + var(--s)*var(--h));height:calc(var(--d)*var(--h) - 3px);background:color-mix(in srgb,var(--c) 18%,#fff);border-left:4px solid var(--c);border-radius:4px;padding:3px 6px;font-size:.7rem;font-weight:700;line-height:1.15;color:color-mix(in srgb,var(--c) 75%,#000);overflow:hidden;transition:opacity .2s}
+.mock.dim li:not(.hit),.mock.dim .ev:not(.hit){opacity:.18}
+.sys-cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between;background:var(--paper);border-radius:8px;padding:22px 26px;border:2px dashed var(--red);background-image:url("assets/paper.jpg");background-size:712px auto;background-blend-mode:soft-light}
+.sys-cta p{margin:0;max-width:60ch}
+.sys-btns{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:860px){.sys{grid-template-columns:1fr}.sys .mock{order:-1}}
+.swipe{display:none;margin:0;padding:0 14px 10px;font-size:.75rem;color:var(--ink-soft)}
+@media (max-width:620px){.swipe{display:block}}
+@media (max-width:620px){.inbox li{grid-template-columns:6px 1fr auto;gap:4px 10px}.inbox .who{grid-column:2}.inbox .tg{grid-column:3;grid-row:1}.inbox .sub{grid-column:2/4}.inbox time{display:none}.inbox li i{grid-row:1/3;height:100%}}
+
+.inbox .sub small{font-weight:600;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);border:1px solid rgba(31,27,24,.2);border-radius:3px;padding:0 4px;margin-right:6px;vertical-align:1px}
+.sys-tabs{flex-wrap:wrap}
+.board-scroll{overflow-x:auto}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:4px 12px 14px;min-width:560px}
+.col{background:rgba(31,27,24,.04);border-radius:6px;padding:8px;display:grid;gap:7px;align-content:start}
+.col h4{margin:2px 2px 4px;font-family:var(--label);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.card{background:#fff;border-radius:5px;border-left:4px solid var(--c);padding:7px 9px;box-shadow:0 2px 6px -3px rgba(60,35,10,.35);transition:opacity .2s}
+.card b{display:block;font-size:.8rem;line-height:1.2}
+.card span{display:block;font-size:.68rem;color:color-mix(in srgb,var(--c) 75%,#000);margin-top:2px;font-weight:600}
+.mock.dim .card:not(.hit){opacity:.18}
+
+.files ul{list-style:none;margin:0;padding:0 0 8px}
+.files li{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:7px 14px 7px calc(14px + var(--i)*22px);border-top:1px solid rgba(31,27,24,.06);font-size:.84rem;transition:opacity .2s}
+.files .fd{width:18px;height:13px;background:var(--c);border-radius:2px 3px 3px 3px;position:relative;margin-top:3px}
+.files .fd::before{content:"";position:absolute;left:0;top:-4px;width:8px;height:5px;background:var(--c);border-radius:2px 2px 0 0}
+.files .fl{width:13px;height:16px;border:1.5px solid var(--c);border-radius:2px;background:#fff;margin-left:3px}
+.files .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.files li:has(.fd) .nm{font-weight:700}
+.files .mt{font-size:.68rem;font-weight:700;color:color-mix(in srgb,var(--c) 75%,#000);white-space:nowrap}
+.mock.dim .files li:not(.hit),.files.dim li:not(.hit){opacity:.18}
+
+.sig .lockup{display:block;aspect-ratio:2500/1052}
+.sig .lockup img{position:absolute;height:auto;max-width:none}
+.sig .lockup{container-type:inline-size}
+.sig .nm{position:absolute;white-space:nowrap;font-family:"Faustine",cursive;font-weight:400;color:var(--red);line-height:1}
+.sig .nm .sw-l{font-family:"Faustine Lower","Faustine",cursive}
+.sig .nm .sw-u{font-family:"Faustine Swash","Faustine",cursive}
+.sig .nm-g{left:3.8cqw;top:.2cqw;font-size:24cqw;letter-spacing:0;padding:.4em .1em .6em .4em;margin:-.4em 0 0 -.4em;-webkit-mask-image:linear-gradient(to right,#000 71%,transparent 82%);mask-image:linear-gradient(to right,#000 71%,transparent 82%)}
+.sig .nm-c{left:9cqw;top:16.7cqw;font-size:21cqw;letter-spacing:0}
+.sig .nm-t{left:57.24%;top:32.795%;width:8.52%}
+
+/* promise note */
+.promise{position:relative;margin-top:26px;background:#fbf6ec;border-radius:4px;padding:26px 24px 18px;transform:rotate(-1.2deg);box-shadow:0 18px 34px -26px rgba(60,35,10,.7);background-image:repeating-linear-gradient(to bottom,transparent 0 29px,rgba(61,90,128,.16) 29px 30px);background-position:0 56px}
+.promise::before{content:"";position:absolute;left:44px;top:0;bottom:0;width:1px;background:rgba(193,12,19,.35)}
+.promise .tape{position:absolute;top:-12px;left:50%;width:110px;height:26px;translate:-50% 0;rotate:2deg;background:rgba(243,233,218,.75);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.promise h3{margin:0 0 6px 30px;font-family:var(--script);font-weight:400;color:var(--red);font-size:2.6rem;line-height:1.1}
+.promise ul{list-style:none;margin:0;padding:0 0 0 30px;display:grid}
+.promise li{position:relative;line-height:30px;font-size:.95rem;padding-left:26px}
+.promise li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:8px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);rotate:-45deg}
+.promise .sig-off{margin:8px 0 0 30px;font-size:.9rem;color:var(--ink-soft)}
+.promise .sig-off span{font-family:var(--script);color:var(--red);font-size:2rem;margin-left:6px;vertical-align:-4px}
+@media (max-width:860px){.about>div:first-child{display:contents}.about .text{order:2}.promise{order:3;margin-top:4px}}
+@media (max-width:620px){.promise{padding:24px 16px 16px}.promise::before{left:28px}.promise h3,.promise ul,.promise .sig-off{margin-left:18px;padding-left:0}.promise ul{padding-left:18px}.promise li{line-height:1.5;padding-block:5px}}
+
+.facts{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.facts li{position:relative;background:var(--paper);border-radius:6px;padding:12px 16px 12px 18px;font-size:.93rem;line-height:1.35;border:1.5px dashed rgba(193,12,19,.4);background-image:url("assets/paper.jpg");background-size:712px auto;background-blend-mode:soft-light}
+.facts li:nth-child(odd){rotate:-.6deg}.facts li:nth-child(even){rotate:.5deg}
+.facts b{display:block;font-family:var(--label);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--red);margin-bottom:4px}
+@media (max-width:520px){.facts{grid-template-columns:1fr}}
+
+/* ---------- animations (only when JS adds html.anim; off for reduced motion) ---------- */
+@keyframes stamp-in{0%{opacity:0;transform:rotate(-20deg) scale(2.2)}60%{opacity:.95;transform:rotate(-6deg) scale(.94)}100%{opacity:.92;transform:rotate(-8deg) scale(1)}}
+@keyframes write{from{clip-path:inset(-20% 100% -20% 0)}to{clip-path:inset(-20% -5% -20% 0)}}
+@keyframes press{0%{opacity:0;transform:scale(1.35)}70%{opacity:1;transform:scale(.97)}100%{opacity:1;transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes grow-x{from{transform:scaleX(0)}}
+@keyframes draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes thud{0%{opacity:0;transform:rotate(-9deg) scale(2)}70%{opacity:.8;transform:rotate(-9deg) scale(.95)}100%{opacity:.75;transform:rotate(-9deg) scale(1)}}
+.anim .hero .stamp{animation:stamp-in .7s cubic-bezier(.3,1.4,.5,1) .15s backwards}
+.anim .sig .nm-g{animation:write 1.6s cubic-bezier(.45,.05,.35,1) .6s backwards}
+.anim .sig .nm-c{animation:write 1.2s cubic-bezier(.45,.05,.35,1) 1.9s backwards}
+.anim .sig .nm-t{animation:press .6s ease-out 3s backwards}
+.anim .sig-line{transform-origin:left;animation:grow-x .9s ease-out 2.6s backwards}
+.anim .nick{animation:fade .8s ease 2.9s backwards}
+.anim .roles>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}
+.anim .roles>:nth-child(1){animation-delay:.4s}.anim .roles>:nth-child(2){animation-delay:.6s}.anim .roles>:nth-child(3){animation-delay:.8s}.anim .roles>:nth-child(4){animation-delay:1s}.anim .roles>:nth-child(5){animation-delay:1.2s}
+.anim .rv{opacity:0}
+.anim .rv.in{opacity:1;animation:rise .8s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards}
+.anim .script-title .brush{clip-path:inset(0 100% 0 0)}
+.anim .script-title.in .brush{clip-path:inset(0 0 0 0);animation:draw 1.1s ease-in-out calc(var(--d,0s) + .45s) backwards}
+.anim .file.in .solved,.anim .solved.pop{animation:thud .5s cubic-bezier(.3,1.4,.5,1) .5s backwards}
+.btn{transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px -12px rgba(120,10,15,.6)}
+.pain,.skill,.facts li,.xhat{transition:transform .2s,box-shadow .2s}
+.pain:hover,.xhat:hover{transform:translateY(-3px);box-shadow:0 16px 30px -22px rgba(60,35,10,.7)}
+/* Enlie's layout changes, 2026-11-28 */
+.about blockquote{margin-top:3px}
+.about blockquote .q-b{margin-top:calc(-.1em - 31px)}
+.about blockquote .q-a2{margin-top:2px}
+.about blockquote .q-c{margin-top:calc(-.15em - 20px);margin-left:2px}
+@media (min-width:861px){#hats .sec-head .label{position:relative;left:-8px;top:-7px;z-index:1}#hats .script-title{margin-top:-94px;translate:-11px 0}}
+footer .foot-logo{width:252px;translate:1px 9px}
+footer p{translate:8px 33px}
+footer{padding-bottom:90px}
+@media (min-width:861px){.sig .lockup{translate:17px 3px;scale:1.18}}
+
+/* Enlie's layout changes, round 2 (2026-11-28) */
+#hats .sec-head .label{font-size:21px}
+#systems .sec-head .label{font-size:25px}
+@media (min-width:861px){
+  .sig .nm-c{translate:-97px -16px}
+  .sig .nm-g{scale:1.09}
+  .sig .nm-t{translate:-30px -6px;scale:1.22}
+  #how-i-help .script-title{margin-top:-51px}
+  #how-i-help .sec-head p{margin-top:-15px;translate:-5px 0}
+  #proof .script-title{margin-top:-74px;translate:15px 0}
+  #proof .sec-head p{margin-top:-30px;translate:12px 0}
+  #hats .skills-intro{margin-top:-47px;translate:-23px 0}
+  #systems .script-title{margin-top:-55px;translate:-8px 0}
+  #systems .sec-head p{margin-top:-38px;translate:-24px 0;font-size:calc(1.05rem*1.01)}
+  #systems .sec-head .label{translate:-11px 22px}
+  #work .script-title{margin-top:-49px;translate:2px 0}
+  #work .sec-head p{margin-top:-31px;translate:42px 0}
+  #testimonials .script-title{margin-top:-33px;translate:2px 0}
+  #testimonials .sec-head p{margin-top:-31px;translate:24px 0}
+  #experience .script-title{margin-top:-45px;translate:2px 0}
+  #experience .sec-head p{margin-top:-24px;translate:6px 0}
+  #kit .script-title{margin-top:-66px;translate:7px 0}
+  #kit .sec-head p{margin-top:-23px;translate:5px 0}
+}
+</style>
+</head>
+<body>
+
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Back to top"><img src="assets/stamp.png" alt="Gevenlie Carreon stamp logo" width="96" height="51"></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#how-i-help">How I help</a></li>
+      <li><a href="#proof">Proof</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+    </ul>
+    <a class="btn btn-red" href="#contact">Let's talk</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <img class="stamp" src="assets/stamp.png" alt="" width="250" height="133">
+      <h1 class="sig"><span class="lockup" role="img" aria-label="Gevenlie Carreon"><span class="nm nm-g">gevenli<span class="sw-l">e</span></span><span class="nm nm-c"><span class="sw-u">&nbsp;C</span>arreon</span><img class="nm-t" src="assets/name-thumb.png" alt="Thumbprint"></span></h1>
+      <div class="sig-line"></div>
+      <div class="nick">Call me Enlie · Remote from Baguio City, Philippines</div>
+    </div>
+    <div class="roles">
+      <ul aria-label="Roles">
+        <li>Executive Assistant</li>
+        <li>Chief of Staff</li>
+        <li>Operations Manager</li>
+      </ul>
+      <p class="headline">One assistant. Every hat. <em>Total focus on you.</em></p>
+      <p class="sub">Some days it feels like everything needs you. It doesn't have to. For more than ten years, I've been the steady hand behind busy leaders, quietly keeping calendars, operations and projects on track. One less thing on your mind. Then another. Then another.</p>
+      <div class="btns">
+        <a class="btn btn-red" href="#contact" data-book>Book a call</a>
+        <a class="btn btn-line" href="Gevenlie-Carreon-Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="results">
+  <div class="wrap">
+    <div class="stats" aria-label="Results at a glance">
+      <div class="stat"><b data-count="10" data-suffix="+">10+</b><span>years supporting leaders and businesses</span></div>
+      <div class="stat"><b data-count="60" data-suffix="%">60%</b><span>less processing time after rebuilding a company's workflow</span></div>
+      <div class="stat"><b data-count="40" data-suffix="%">40%</b><span>fewer missed deadlines with a calendar system I built</span></div>
+      <div class="stat"><b data-count="40" data-suffix="%">40%</b><span>of targeted Fortune 500 tech execs converted in one month</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <blockquote><span class="q-a">The best</span> <span class="q-b">jack of all trades</span> <span class="q-a q-a2">is the one who knows</span> <span class="q-c">how to learn.</span></blockquote>
+      <div class="edu">
+        <span class="label">Education</span>
+        <div><b>Juris Doctor studies</b><small>Saint Louis University, Baguio City · 2014 to 2015, 2017 to 2018</small></div>
+        <div><b>Bachelor of Arts in Legal Studies</b><small>Saint Louis University, Baguio City · 2010 to 2014</small></div>
+      </div>
+      <div class="promise">
+        <span class="tape" aria-hidden="true"></span>
+        <h3>My promise to you</h3>
+        <ul>
+          <li>Your needs, spotted before you ask.</li>
+          <li>Problems flagged early, fix in hand.</li>
+          <li>I do what I say, when I say.</li>
+          <li>Every loop closed. Nothing slips.</li>
+          <li>You'll always know where things stand.</li>
+        </ul>
+        <p class="sig-off">With care, <span>Enlie</span></p>
+      </div>
+    </div>
+    <div class="text">
+      <p class="hi">Hi, I'm Enlie.</p>
+      <p>Some people collect job titles. I collect “I don't know what we'd do without you.”</p>
+      <p>For more than ten years, I've been the person leaders lean on, and I never take that trust lightly. I helped a gas company in the Philippines rebuild the way it runs, brought Fortune 500 data executives together at summits in New York, and kept a Silicon Valley CEO's week calm and on time. But what I'm proudest of is how people felt along the way: heard, supported and a little less alone in the work.</p>
+      <p>Before all that, I studied law at Saint Louis University, first Legal Studies and then the Juris Doctor program. Law taught me to read the fine print, keep confidences and think three steps ahead. It also taught me that behind every file is a person, and that's how I treat everyone I support.</p>
+      <p>I've worn many hats: operations, HR, events, design, social media and lead generation. Not because I couldn't choose, but because whenever someone needed help, I wanted to be the one who could say yes. I still do. I'll keep your worries safe with me and show up for you with care, every single day. And I'll celebrate every one of your wins, because when you win, I win too.</p>
+      <ul class="facts">
+        <li><b>Based in</b>Baguio City, Philippines</li>
+        <li><b>Hours</b>Your time zone, wherever you are</li>
+        <li><b>Always on</b>Backup computer, internet and power</li>
+        <li><b>Trained in</b>Law, so discretion comes naturally</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+<section id="how-i-help">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="script-title">Sound familiar?</h2>
+      <p>These are the things executives tell me before we start working together. Tap any of them to see how I'd take it off your plate.</p>
+    </div>
+    <div class="pains" id="pains"></div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+<section id="proof">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="script-title">Case files</h2>
+      <p>Real problems, what I did about them, and what changed.</p>
+    </div>
+    <div class="cases">
+      <div class="tabs" role="tablist" aria-label="Case studies" id="tabs"></div>
+      <article class="file" role="tabpanel" id="file" tabindex="0"></article>
+    </div>
+  </div>
+</section>
+
+<section id="hats">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="label">Jack of all trades, focused on you</span>
+      <h2 class="script-title">Every hat</h2>
+    </div>
+    <p class="skills-intro">Tap any skill to see what I do, how I do it and where I've done it.</p>
+    <div class="skills">
+      <div class="skill-list">
+        <details class="skill" open>
+          <summary><span class="num">01</span><span class="st"><h3>Calendar and meeting management</h3><span class="tag">Your week, protected.</span></span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="skill-body">
+            <ul><li>I own your calendar across every company and your personal life, so nothing overlaps and nothing gets double-booked.</li><li>I prepare agendas, briefs and materials so you walk into every meeting ready.</li><li>Morning updates, reminders and follow-ups keep the day on track.</li><li>I work in your time zone, wherever you are.</li></ul>
+            <p class="proof"><b>Proof</b>Built a calendar system that cut missed deadlines by 40%. Today I run a founder's calendar across two businesses with zero double bookings.</p>
+            <p class="tools-line"><b>Tools</b>Google Workspace, Microsoft 365, Zoom, Teams, Google Meet</p>
+          </div>
+        </details>
+        <details class="skill">
+          <summary><span class="num">02</span><span class="st"><h3>Inbox and communications</h3><span class="tag">Correspondence in your voice.</span></span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="skill-body">
+            <ul><li>I triage your inbox and draft replies that sound like you.</li><li>I act as the first point of contact for clients and stakeholders, so you only see what needs you.</li><li>I keep you, your team and your partners in sync with clear updates.</li><li>Every inquiry gets an accurate answer, quickly.</li></ul>
+            <p class="proof"><b>Proof</b>Primary point of contact for clients across two businesses at ElasticIT, and liaison between the founder of Mindfulness Matters and her partners.</p>
+            <p class="tools-line"><b>Tools</b>Gmail, Outlook, Slack, Teams</p>
+          </div>
+        </details>
+        <details class="skill">
+          <summary><span class="num">03</span><span class="st"><h3>Project management and follow-through</h3><span class="tag">Decisions turn into action.</span></span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="skill-body">
+            <ul><li>I track every project across your ventures: owners, deadlines and deliverables.</li><li>I flag risks early and fix them before they become problems.</li><li>I give leadership short status updates instead of long meetings.</li><li>I chase the follow-ups so you don't have to.</li></ul>
+            <p class="proof"><b>Proof</b>Coordinated multiple concurrent projects for a design firm's CEO, principal designers and project manager at BACQYARD.</p>
+            <p class="tools-line"><b>Tools</b>Jira, ClickUp, Trello, Asana, Monday, Moovila</p>
+          </div>
+        </details>
+        <details class="skill">
+          <summary><span class="num">04</span><span class="st"><h3>Process mapping and workflow design</h3><span class="tag">Faster, cleaner operations.</span></span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="skill-body">
+            <ul><li>I map how work really moves through your business and find the bottlenecks.</li><li>I redesign workflows to remove wasted steps and handoffs.</li><li>I lead the team through the change so the new way sticks.</li></ul>
+            <p class="proof"><b>Proof</b>Rebuilt Baguio Gas's full business workflow and cut processing time by 60%, while serving as Interim Officer-in-Charge.</p>
+            <p class="tools-line"><b>Tools</b>Process maps, Google Sheets, Excel</p>
+          </div>
+        </details>
+        <details class="skill">
+          <summary><span class="num">05</span><span class="st"><h3>Systems, SOPs and training</h3><span class="tag">Your business runs even when you step away.</span></span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="skill-body">
+            <ul><li>I set up organizational systems that keep records accurate and easy to find.</li><li>I write SOPs and process documentation anyone can follow.</li><li>I train and supervise teams on new tools and routines.</li></ul>
+            <p class="proof"><b>Proof</b>New record systems raised accuracy by 20% at Joe's Diesel. Wrote the process documentation and training programs at Baguio Gas.</p>
+            <p class="tools-line"><b>Tools</b>Google Docs, Word, PowerPoint, Canva</p>
+          </div>
+        </details>
+        <details class="skill">
+          <summary><span class="num">06</span><span class="st"><h3>Research, data and reporting</h3><span class="tag">Clear numbers, ready when you need them.</span></span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="skill-body">
+            <ul><li>I research people, companies and markets and hand you a short summary.</li><li>I build and clean databases and contact lists.</li><li>I track metrics and turn them into simple reports.</li><li>I handle expense tracking and record keeping.</li></ul>
+            <p class="proof"><b>Proof</b>Built a client contact database at BCI Summit that increased sales, and tracked LinkedIn engagement metrics at salesDNA.ai.</p>
+            <p class="tools-line"><b>Tools</b>Excel, Google Sheets, HubSpot, Apollo</p>
+          </div>
+        </details>
+        <details class="skill">
+          <summary><span class="num">07</span><span class="st"><h3>Event management</h3><span class="tag">In person, virtual and hybrid.</span></span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="skill-body">
+            <ul><li>I handle events end to end: venue, speakers, invitations, run of show and follow-up.</li><li>I run several events at once without dropping details.</li><li>I manage the tech for virtual and hybrid sessions.</li></ul>
+            <p class="proof"><b>Proof</b>Produced hybrid summits for Fortune 500 data executives in New York, with eight virtual panels and an in-person dinner, and no logistical issues.</p>
+            <p class="tools-line"><b>Tools</b>Zoom, event platforms, Canva</p>
+          </div>
+        </details>
+        <details class="skill">
+          <summary><span class="num">08</span><span class="st"><h3>Personal and life admin</h3><span class="tag">Fewer things on your mind.</span></span><span class="pm" aria-hidden="true"></span></summary>
+          <div class="skill-body">
+            <ul><li>Personal appointments, household logistics and travel, handled with the same care as business work.</li><li>Reservations, renewals, gifts and the small things that pile up.</li><li>Total discretion with personal and confidential information.</li></ul>
+            <p class="proof"><b>Proof</b>Handle the founder's personal appointments, life admin and household logistics alongside business support at ElasticIT.</p>
+            <p class="tools-line"><b>Tools</b>Google Workspace, travel and booking sites</p>
+          </div>
+        </details>
+      </div>
+      <aside class="extra">
+        <span class="label">Extra hats, when you need them</span>
+        <p>So you don't have to hire three people for three jobs. Not my headline, but I deliver.</p>
+        <div class="xhat"><h3>Marketing and social media</h3><p>15% more engagement from CROs and sales managers on LinkedIn at salesDNA.ai, and 20% follower growth in six months at The Unconditioned Woman.</p></div>
+        <div class="xhat"><h3>Lead generation</h3><p>40% of targeted Fortune 500 tech executives converted into members in one month at BCI Summit. I build segmented prospect lists with Apollo, Lead411, RocketReach, LinkedHelper and GHL.</p></div>
+        <div class="xhat"><h3>Design, decks and reports</h3><p>5 to 10 ads and visual assets every week, plus brochures, white papers and presentations, in Canva, InDesign and Illustrator.</p></div>
+        <div class="xhat"><h3>Photo and video editing</h3><p>Reels, TikToks and event photos, edited in Photoshop, Lightroom and Snapseed.</p></div>
+        <ul class="chips"><li>HR and onboarding</li><li>CRM upkeep</li><li>Websites in Wix and Webflow</li><li>Email campaigns</li></ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+<section id="systems">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="label">A peek at how I work</span>
+      <h2 class="script-title">My systems</h2>
+      <p>Color-coded inbox, calendar, project and file systems I set up for the executives I support. Tap a tip to see it in action.</p>
+    </div>
+    <div class="sys-tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-sys="inbox">Inbox &amp; conversations</button>
+      <button role="tab" aria-selected="false" data-sys="cal">Calendar</button>
+      <button role="tab" aria-selected="false" data-sys="proj">Projects</button>
+      <button role="tab" aria-selected="false" data-sys="files">Files &amp; documents</button>
+    </div>
+
+    <div class="sys" id="sys-inbox">
+      <ol class="tips">
+        <li data-c="red"><b>Needs you</b>One system for email, Slack, WhatsApp and Teams. Only decisions only you can make reach you. I draft the reply, so you just approve.</li>
+        <li data-c="vip"><b>VIP</b>Key clients, investors and family. Flagged the moment they land and never left waiting.</li>
+        <li data-c="amber"><b>Waiting on</b>Everything someone owes you, with a follow-up date. I chase it so you don't have to.</li>
+        <li data-c="blue"><b>FYI</b>Updates, newsletters and receipts. Summed up in your morning brief instead of your inbox.</li>
+        <li data-c="green"><b>Handled</b>Things I answered for you, filed with a one-line note so you always know what was said.</li>
+      </ol>
+      <div class="mock inbox" aria-label="Sample inbox">
+        <div class="mock-bar"><span></span><span></span><span></span><em>Inbox &amp; messages, 9:00 AM</em></div>
+        <div class="brief"><b>Morning brief</b> 2 need you · 1 VIP · 3 waiting on · 6 FYI summarized · 9 handled overnight</div>
+        <ul>
+          <li data-c="vip"><i></i><span class="who">Board chair</span><span class="sub">Q3 numbers before Thursday?</span><span class="tg">VIP</span><time>8:52</time></li>
+          <li data-c="red"><i></i><span class="who">Legal counsel</span><span class="sub">Contract redlines: approve draft reply</span><span class="tg">Needs you</span><time>8:40</time></li>
+          <li data-c="red"><i></i><span class="who">Head of Sales</span><span class="sub"><small>Slack</small>Pick one: two pricing options</span><span class="tg">Needs you</span><time>8:15</time></li>
+          <li data-c="amber"><i></i><span class="who">Design agency</span><span class="sub"><small>WhatsApp</small>Deck revisions, follow up Wed</span><span class="tg">Waiting on</span><time>Yest</time></li>
+          <li data-c="amber"><i></i><span class="who">Accountant</span><span class="sub">Signed tax forms, follow up Fri</span><span class="tg">Waiting on</span><time>Yest</time></li>
+          <li data-c="blue"><i></i><span class="who">Industry newsletter</span><span class="sub">Summed up in your brief</span><span class="tg">FYI</span><time>7:30</time></li>
+          <li data-c="green"><i></i><span class="who">New client</span><span class="sub"><small>Teams</small>Onboarding call booked for Tue 2 PM</span><span class="tg">Handled</span><time>7:05</time></li>
+          <li data-c="green"><i></i><span class="who">Airline</span><span class="sub">Seat changed to aisle, itinerary updated</span><span class="tg">Handled</span><time>6:48</time></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sys" id="sys-cal" hidden>
+      <ol class="tips">
+        <li data-c="red"><b>Focus time</b>Protected blocks for deep work. I defend them like meetings, because they are.</li>
+        <li data-c="blue"><b>External meetings</b>Every one comes with a prep brief the day before: who, why and what you need to decide.</li>
+        <li data-c="green"><b>Team time</b>Internal meetings batched into the same afternoons, so the rest of your week stays clear.</li>
+        <li data-c="amber"><b>Buffers and travel</b>15 minutes between meetings and real travel time, so you're never running late.</li>
+        <li data-c="vip"><b>Personal</b>Gym, school pickup, family dinner. Non-negotiable and private.</li>
+      </ol>
+      <div class="mock cal" aria-label="Sample week calendar">
+        <div class="mock-bar"><span></span><span></span><span></span><em>Your week</em></div>
+        <p class="swipe">Swipe to see the whole week.</p>
+        <div class="cal-scroll"><div class="cal-grid">
+          <div class="hrs"><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+          <div class="day"><h4>Mon</h4><div class="ev" data-c="vip" style="--s:0;--d:1">Gym</div><div class="ev" data-c="red" style="--s:1.25;--d:2.25">Focus: strategy</div><div class="ev" data-c="amber" style="--s:3.5;--d:.5">Buffer</div><div class="ev" data-c="blue" style="--s:4;--d:1">Investor call</div><div class="ev" data-c="blue" style="--s:6;--d:1">Client review</div><div class="ev" data-c="amber" style="--s:7;--d:.25"></div></div>
+          <div class="day"><h4>Tue</h4><div class="ev" data-c="red" style="--s:0;--d:2">Focus time</div><div class="ev" data-c="blue" style="--s:2.25;--d:1">Partner meeting</div><div class="ev" data-c="green" style="--s:5;--d:1">1:1 Ops</div><div class="ev" data-c="green" style="--s:6.25;--d:1">Team sync</div><div class="ev" data-c="green" style="--s:7.5;--d:.75">1:1 Sales</div></div>
+          <div class="day"><h4>Wed</h4><div class="ev" data-c="vip" style="--s:0;--d:1">Gym</div><div class="ev" data-c="amber" style="--s:1.25;--d:.75">Travel</div><div class="ev" data-c="blue" style="--s:2;--d:2">Offsite with client</div><div class="ev" data-c="amber" style="--s:4;--d:.75">Travel</div><div class="ev" data-c="red" style="--s:5.5;--d:2.5">Focus: hiring plan</div></div>
+          <div class="day"><h4>Thu</h4><div class="ev" data-c="red" style="--s:0;--d:2">Focus time</div><div class="ev" data-c="blue" style="--s:2.25;--d:1">Board prep</div><div class="ev" data-c="green" style="--s:5;--d:1.5">Leadership meeting</div><div class="ev" data-c="green" style="--s:6.75;--d:.75">1:1 Finance</div><div class="ev" data-c="vip" style="--s:8.5;--d:1">School pickup</div></div>
+          <div class="day"><h4>Fri</h4><div class="ev" data-c="vip" style="--s:0;--d:1">Gym</div><div class="ev" data-c="red" style="--s:1.25;--d:2.75">Focus: weekly review</div><div class="ev" data-c="blue" style="--s:5;--d:1">Press interview</div><div class="ev" data-c="vip" style="--s:8;--d:1.5">Family dinner</div></div>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="sys" id="sys-proj" hidden>
+      <ol class="tips">
+        <li data-c="vip"><b>Your decision</b>Anything only you can decide, batched into one 15-minute review each week instead of scattered pings.</li>
+        <li data-c="red"><b>At risk</b>Flagged the moment a deadline slips, with the fix I recommend already attached.</li>
+        <li data-c="blue"><b>In progress</b>Every task has one owner and one due date, across all your ventures, in one place.</li>
+        <li data-c="amber"><b>Waiting on</b>Blocked by someone else. I track who, and I follow up until it moves.</li>
+        <li data-c="green"><b>Done</b>Closed, filed and summed up in your Friday recap, so you see progress without asking.</li>
+      </ol>
+      <div class="mock proj" aria-label="Sample project board">
+        <div class="mock-bar"><span></span><span></span><span></span><em>Projects board</em></div>
+        <div class="brief"><b>Friday recap</b> 5 done · 1 at risk · 2 need your decision · 3 waiting on others</div>
+        <p class="swipe">Swipe to see the whole board.</p>
+        <div class="board-scroll"><div class="board">
+          <div class="col"><h4>This week</h4>
+            <div class="card" data-c="vip"><b>Approve Q1 budget</b><span>Your decision · Mon</span></div>
+            <div class="card" data-c="vip"><b>Choose event venue</b><span>Your decision · Wed</span></div>
+            <div class="card" data-c="blue"><b>Board deck draft</b><span>Ops lead · Thu</span></div>
+          </div>
+          <div class="col"><h4>In progress</h4>
+            <div class="card" data-c="red"><b>Website launch</b><span>At risk · 3 days late · fix attached</span></div>
+            <div class="card" data-c="blue"><b>Hire: sales manager</b><span>HR · Fri</span></div>
+            <div class="card" data-c="blue"><b>CRM cleanup</b><span>Me · Thu</span></div>
+          </div>
+          <div class="col"><h4>Waiting on</h4>
+            <div class="card" data-c="amber"><b>Signed contract</b><span>Client · follow up Tue</span></div>
+            <div class="card" data-c="amber"><b>Brand assets</b><span>Agency · follow up Wed</span></div>
+            <div class="card" data-c="amber"><b>Bank documents</b><span>Accountant · follow up Fri</span></div>
+          </div>
+          <div class="col"><h4>Done</h4>
+            <div class="card" data-c="green"><b>Investor update sent</b></div>
+            <div class="card" data-c="green"><b>Offsite booked</b></div>
+            <div class="card" data-c="green"><b>New SOPs shared</b></div>
+            <div class="card" data-c="green"><b>Q3 taxes filed</b></div>
+            <div class="card" data-c="green"><b>Vendor renewed</b></div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+
+    <div class="sys" id="sys-files" hidden>
+      <ol class="tips">
+        <li data-c="red"><b>One home for everything</b>One shared drive with the same folders for every company you run, so nothing lives in random inboxes or desktops.</li>
+        <li data-c="blue"><b>A naming rule</b>Date, client, document, version. Every file is findable in seconds, and the latest version is always obvious.</li>
+        <li data-c="green"><b>Ready-made templates</b>Agendas, proposals, SOPs and reports start from a template, so work looks consistent and gets done faster.</li>
+        <li data-c="amber"><b>A "To sign" folder</b>Contracts and approvals waiting on you live in one place with due dates. Nothing sits unsigned.</li>
+        <li data-c="vip"><b>Private and secure</b>Legal, financial and personal files are locked down, and access is shared only with the people who need it.</li>
+      </ol>
+      <div class="mock files" aria-label="Sample shared drive">
+        <div class="mock-bar"><span></span><span></span><span></span><em>Shared drive</em></div>
+        <div class="brief"><b>Weekly tidy</b> 14 files renamed · 6 filed from inboxes · 2 contracts waiting in To sign</div>
+        <ul>
+          <li data-c="red" style="--i:0"><i class="fd"></i><span class="nm">01 Company A</span><span class="mt">Same 6 folders</span></li><li data-c="red" style="--i:1"><i class="fd"></i><span class="nm">Finance</span><span class="mt"></span></li><li data-c="red" style="--i:1"><i class="fd"></i><span class="nm">Clients</span><span class="mt"></span></li><li data-c="blue" style="--i:2"><i class="fl"></i><span class="nm">2026-11-24_ClientX_Proposal_v3.pdf</span><span class="mt">Final</span></li><li data-c="blue" style="--i:2"><i class="fl"></i><span class="nm">2026-11-20_ClientX_MeetingNotes.docx</span><span class="mt"></span></li><li data-c="red" style="--i:1"><i class="fd"></i><span class="nm">Team and HR</span><span class="mt"></span></li><li data-c="red" style="--i:0"><i class="fd"></i><span class="nm">02 Company B</span><span class="mt">Same 6 folders</span></li><li data-c="green" style="--i:0"><i class="fd"></i><span class="nm">03 Templates</span><span class="mt"></span></li><li data-c="green" style="--i:1"><i class="fl"></i><span class="nm">Meeting agenda.docx</span><span class="mt"></span></li><li data-c="green" style="--i:1"><i class="fl"></i><span class="nm">Client proposal.docx</span><span class="mt"></span></li><li data-c="green" style="--i:1"><i class="fl"></i><span class="nm">SOP template.docx</span><span class="mt"></span></li><li data-c="amber" style="--i:0"><i class="fd"></i><span class="nm">04 To sign</span><span class="mt">2 waiting</span></li><li data-c="amber" style="--i:1"><i class="fl"></i><span class="nm">2026-11-27_Vendor_Contract.pdf</span><span class="mt">Due Mon</span></li><li data-c="vip" style="--i:0"><i class="fd"></i><span class="nm">05 Private</span><span class="mt">Only you and me</span></li><li data-c="vip" style="--i:1"><i class="fd"></i><span class="nm">Legal, health, family</span><span class="mt">Locked</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sys-cta">
+      <p><b>Every executive works differently.</b> These are starting points. I'll customize your inbox, calendar, projects and files to your goals, your habits and how you like to work.</p>
+      <div class="sys-btns"><a class="btn btn-red" href="#contact" data-book>Book a call</a><a class="btn btn-line" href="mailto:enliecarreon19@gmail.com?subject=Let%27s%20talk%20about%20my%20inbox%20and%20calendar">Email me</a></div>
+    </div>
+  </div>
+</section>
+
+
+<div class="divider" aria-hidden="true"></div>
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="script-title">Things I've made</h2>
+      <p>Event banners, speaker cards, brochures, white papers, social posts and photography, designed for the teams I've supported.</p>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+  <dialog id="lightbox" aria-label="Work sample">
+    <img id="lb-img" src="" alt="">
+    <form method="dialog"><span id="lb-cap"></span><button value="close">Close</button></form>
+  </dialog>
+</section>
+
+<section id="testimonials">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="script-title">Testimonials</h2>
+      <p>Straight from the Teams chats, Slack threads, emails and texts of the people I've worked with.</p>
+    </div>
+    <div class="wall" id="wall"></div>
+  </div>
+</section>
+
+
+<div class="divider" aria-hidden="true"></div>
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="script-title">Experience</h2>
+      <p>Eleven years, from classrooms and HR offices to the CEO's inbox.</p>
+    </div>
+    <ol class="timeline" id="timeline"></ol>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+<section id="kit">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="script-title">My toolkit</h2>
+      <p>I'm comfortable in whatever your team already uses, and quick to learn what's new.</p>
+    </div>
+    <div class="kit">
+      <div class="tools">
+        <dl>
+          <div><dt>AI</dt><dd>ChatGPT, Claude (Code and Cowork), Gemini, Open Code</dd></div>
+          <div><dt>Office</dt><dd>Microsoft Office (Excel, Word, PowerPoint, Publisher), Google Workspace (Docs, Sheets, Slides, Drive)</dd></div>
+          <div><dt>Project management</dt><dd>Jira, ClickUp, Trello, Asana, Monday, Moovila</dd></div>
+          <div><dt>Meetings and chat</dt><dd>Slack, Microsoft Teams, Zoom, Google Meet</dd></div>
+          <div><dt>CRM and email</dt><dd>GHL, HubSpot, Mailchimp, SendGrid, Marketo, Mailgun, Sendinblue</dd></div>
+          <div><dt>Lead generation</dt><dd>GoHighLevel (GHL), Apollo, RocketReach, Lead411, LinkedHelper</dd></div>
+          <div><dt>Design</dt><dd>Canva, InDesign, Illustrator, Procreate, Photoshop, Lightroom, Snapseed</dd></div>
+          <div><dt>Web and social</dt><dd>Wix, Webflow, LinkedIn, Instagram, TikTok, Facebook</dd></div>
+        </dl>
+      </div>
+      <div class="side">
+        <div class="setup">
+          <span class="label">Always online</span>
+          <ul>
+            <li><span><b>Main:</b> iMac M1 · 97 Mbps down / 67 Mbps up</span></li>
+            <li><span><b>Backup:</b> MacBook Pro M3 · 284 Mbps down / 292 Mbps up</span></li>
+            <li><span><b>Power:</b> power station and generator for outages</span></li>
+          </ul>
+          <p style="margin:0;font-size:.9rem;opacity:.85">If anything fails, I switch over in minutes and you never hear about it.</p>
+        </div>
+        <div class="disc">
+          <span class="label">How I work</span>
+          <p>See my DISC behavioral profile to understand how I communicate and work best.</p>
+          <a class="btn btn-line" href="https://assessment.tonyrobbins.com/disc-results-page/?email=enliecarreon19@gmail.com&amp;eid=701d4da617114d5e9a07a63ae572a701" target="_blank" rel="noopener">View my DISC results</a>
+          <p style="font-size:.8rem">Behavioral Score ID: 580-2060-854</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="letter">
+      <img class="stamp" src="assets/stamp.png" alt="" width="150" height="80">
+      <div class="lede">
+        <span class="par-avion">PAR AVION · PRIORITY</span>
+        <span class="label">Let's work together</span>
+        <h2>Ready to get your time back?</h2>
+        <p>Tell me what's on your plate. I'll show you what I'd take off it in the first week.</p>
+        <div class="btns">
+          <a class="btn btn-red" href="mailto:enliecarreon19@gmail.com?subject=Let's%20talk" data-book>Book a call</a>
+          <a class="btn btn-line" href="Gevenlie-Carreon-Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+        </div>
+      </div>
+      <ul class="ways">
+        <li><span class="label">Email</span><a href="mailto:enliecarreon19@gmail.com">enliecarreon19@gmail.com</a><button class="copy" data-copy="enliecarreon19@gmail.com">Copy</button></li>
+        <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/enliecarreon" target="_blank" rel="noopener">linkedin.com/in/enliecarreon</a><button class="copy" data-copy="https://www.linkedin.com/in/enliecarreon">Copy</button></li>
+        <li><span class="label">OnlineJobs</span><a href="https://www.onlinejobs.ph/jobseekers/info/1547868" target="_blank" rel="noopener">onlinejobs.ph/jobseekers/info/1547868</a><button class="copy" data-copy="https://www.onlinejobs.ph/jobseekers/info/1547868">Copy</button></li>
+        <li><span class="label">WhatsApp &amp; iMessage</span><span class="v">+63 968 407 7607</span><button class="copy" data-copy="+639684077607">Copy</button></li>
+        <li><span class="label">Telegram</span><span class="v">+63 975 260 1292</span><button class="copy" data-copy="+639752601292">Copy</button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img class="foot-logo" src="assets/stamp.png" alt="" width="160" height="85">
+  <p>Accomplishing goals with creative flair</p>
+</footer>
+
+<script>
+document.querySelectorAll(".script-title").forEach(h => {
+  const t = h.textContent; if (/[^A-Za-z\s]$/.test(t.trim())) return;
+  const m = t.match(/[A-Za-z](?=[^A-Za-z]*$)/);
+  if (!m) return; const i = m.index;
+  const rest = t.slice(i + 1);
+  h.innerHTML = t.slice(0, i) + '<span class="swash-end">' + t[i] + "</span>" + (rest ? '<span class="swash-after">' + rest + "</span>" : "");
+});
+document.querySelectorAll(".script-title").forEach(h => { const b = document.createElement("span"); b.className = "brush"; b.setAttribute("aria-hidden", "true"); h.appendChild(b); });
+const fitBrush = () => document.querySelectorAll(".script-title").forEach(h => { const b = h.querySelector(".brush"), e = h.querySelector(".swash-end"); if (!b || !e) return; const end = e.offsetLeft + e.offsetWidth * 0.45; b.style.right = Math.max(0, h.clientWidth - end) + "px"; });
+document.fonts.ready.then(fitBrush); addEventListener("resize", fitBrush);
+document.querySelectorAll(".sys-tabs button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".sys-tabs button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.getElementById("sys-inbox").hidden = b.dataset.sys !== "inbox";
+  document.getElementById("sys-cal").hidden = b.dataset.sys !== "cal";
+  document.getElementById("sys-proj").hidden = b.dataset.sys !== "proj";
+  document.getElementById("sys-files").hidden = b.dataset.sys !== "files";
+}));
+document.querySelectorAll(".sys").forEach(sys => {
+  const mock = sys.querySelector(".mock"), tips = sys.querySelectorAll(".tips li");
+  const show = c => { tips.forEach(t => t.classList.toggle("on", t.dataset.c === c)); mock.classList.toggle("dim", !!c); mock.querySelectorAll("[data-c]").forEach(x => x.classList.toggle("hit", x.dataset.c === c)); };
+  tips.forEach(t => { t.addEventListener("mouseenter", () => show(t.dataset.c)); t.addEventListener("click", () => show(t.dataset.c)); });
+  sys.querySelector(".tips").addEventListener("mouseleave", () => { if (matchMedia("(hover:hover)").matches) show(null); });
+});
+const BOOK_URL = ""; // paste booking link here
+if (BOOK_URL) document.querySelectorAll("[data-book]").forEach(a => { a.href = BOOK_URL; a.target = "_blank"; a.rel = "noopener"; });
+
+const pains = [
+  ["My calendar runs me.", "I own your calendar across every company and your personal life, protect your focus time, and make sure you walk into every meeting prepared.", "Built a calendar system that cut missed deadlines by 40%. Today I run a founder's calendar across two businesses with zero double bookings."],
+  ["My inbox is a second job.", "I triage, draft replies in your voice and handle what doesn't need you, so you only see what does.", "Primary point of contact for clients and stakeholders for three different founders and CEOs."],
+  ["Ten projects, and none of them finishing.", "I track every project, deadline and owner, and flag problems before they turn into fires.", "Keep concurrent projects moving across a founder's two businesses, and across designers and project managers at a design firm."],
+  ["Our operations are held together with tape.", "I map your processes, find the bottlenecks, write the SOPs and train the team.", "Cut processing time by 60% across a company's full business workflow. Process strategies that lifted performance by 20%."],
+  ["Nothing moves unless I push it.", "I anticipate what you need and solve problems on my own, so you stop managing your assistant.", "As Interim Officer-in-Charge, ran daily operations and kept everything steady through a leadership transition."],
+  ["I'd need three hires to cover everything.", "One person who can also run your events, design your decks, post on LinkedIn and build lead lists.", "Ran hybrid summits for Fortune 500 data executives and grew LinkedIn engagement with sales leaders by 15%."],
+  ["Life admin keeps leaking into my workday.", "Personal appointments, travel, household logistics and expenses, handled with the same care as the business.", "Handle a founder's personal and household admin alongside the business, every week."],
+  ["I need someone I can trust with everything.", "Law-trained discretion. Your inbox, finances, clients and family logistics stay confidential, always.", "Trusted with founders' communications, expense records and personal affairs for years at a time."]
+];
+const painsEl = document.getElementById("pains");
+pains.forEach(([q, fix, proof], i) => {
+  const d = document.createElement("article");
+  d.className = "pain"; d.dataset.open = "false";
+  d.innerHTML = `<q>${q}</q>
+    <button class="toggle" aria-expanded="false" aria-controls="fix${i}"><i>+</i> How I fix it</button>
+    <div class="fix" id="fix${i}" hidden><p>${fix}</p><p class="proof"><b>Proof:</b> ${proof}</p></div>`;
+  const btn = d.querySelector("button"), fx = d.querySelector(".fix");
+  btn.addEventListener("click", () => { const o = d.dataset.open !== "true"; d.dataset.open = o; btn.setAttribute("aria-expanded", o); fx.hidden = !o; });
+  painsEl.appendChild(d);
+});
+
+const cases = [
+  { tab: "Founder's right hand", co: "ElasticIT", role: "Executive Assistant", when: "2025 to present",
+    title: "Being a founder's right hand across two businesses",
+    problem: "A founder running two businesses, plus a personal life, with no one holding it all together.",
+    did: "I manage communications in the founder's voice, coordinate calendars across both companies and personal commitments, track projects across ventures, and handle expenses, records and household logistics.",
+    result: "The founder is never double-booked, always prepared, and spends less time directing and more time leading." },
+  { tab: "Design firm leadership", co: "BACQYARD", role: "Senior Executive Assistant", when: "2025 to 2026",
+    title: "Keeping a design firm's leadership in sync",
+    problem: "A CEO, principal designers and a project manager juggling several client projects at once, with updates slipping between leadership and the team.",
+    did: "I became the main point of contact for clients, managed leadership's calendars, meetings and correspondence, tracked deadlines and deliverables across every active project, and streamlined how leadership and the team communicated.",
+    result: "Projects delivered on time, clients kept informed without chasing, and a leadership team free to focus on design instead of admin." },
+  { tab: "Operations overhaul", co: "Baguio Gas Corporation", role: "Workflow Manager & Interim OIC", when: "2024 to 2025",
+    title: "Untangling operations at a growing gas company",
+    problem: "Slow, inconsistent processes were holding the team back, and the company needed someone to keep operations steady during a leadership transition.",
+    did: "I mapped the existing workflows, found the bottlenecks, rebuilt the process, wrote new documentation and trained the team. Then I stepped in as Interim Officer-in-Charge to run daily operations.",
+    result: "<span class='big-result'>60% less processing time</span> across the full business workflow, a team trained on the new way of working, and no break in operations during the transition." },
+  { tab: "Silicon Valley CEO", co: "salesDNA.ai, Palo Alto", role: "Executive Assistant & Marketing Analyst", when: "2023 to 2025",
+    title: "Freeing up a Silicon Valley CEO",
+    problem: "A startup CEO juggling a packed calendar, cross-team communication and a brand that needed to reach sales leaders.",
+    did: "I took over the calendar and built an organized calendar system, streamlined communication between the CEO and teams, built segmented prospect lists for sales, managed HubSpot and ran the LinkedIn strategy.",
+    result: "<span class='big-result'>15% more engagement</span> from CROs and sales managers on LinkedIn, and a post that drove more than 100% growth in impressions." },
+  { tab: "Fortune 500 summits", co: "BCI Summit, New York", role: "Events Manager & Executive Assistant", when: "2021 to 2022",
+    title: "Running summits for Fortune 500 executives",
+    problem: "A small team hosting high-stakes events for senior data leaders, with a CEO who needed support on everything at once.",
+    did: "I planned and ran a steady calendar of in-person and virtual events, including hybrid summits with eight virtual panels and an in-person New York dinner, with speakers from Mars Wrigley, GE Power, Halliburton and Stanley Black & Decker. I also ran the CEO's calendar and inbox, designed 5 to 10 ads every week and led LinkedIn campaigns.",
+    result: "Events delivered with no logistical issues, <span class='big-result'>40% fewer missed deadlines</span> after I built a new calendar system, and a <span class='big-result'>40% conversion rate</span> of targeted Fortune 500 tech executives into members within one month." }
+];
+const tabsEl = document.getElementById("tabs"), fileEl = document.getElementById("file");
+function showCase(i, focus) {
+  const c = cases[i];
+  [...tabsEl.children].forEach((t, j) => { t.setAttribute("aria-selected", j === i); t.tabIndex = j === i ? 0 : -1; });
+  fileEl.setAttribute("aria-labelledby", "tab" + i);
+  fileEl.innerHTML = `<span class="label">Case file 0${i + 1} of 0${cases.length}</span>
+    <h3>${c.title}</h3>
+    <div class="meta"><span class="label">${c.role}</span><span class="label">${c.co}</span><span class="label">${c.when}</span></div>
+    <ul class="steps">
+      <li><span class="label">The problem</span><p>${c.problem}</p></li>
+      <li><span class="label">What I did</span><p>${c.did}</p></li>
+      <li><span class="label">The result</span><p>${c.result}</p></li>
+    </ul><span class="solved" aria-hidden="true">SOLVED</span>`;
+  if (focus) tabsEl.children[i].focus();
+}
+cases.forEach((c, i) => {
+  const b = document.createElement("button");
+  b.className = "tab"; b.role = "tab"; b.id = "tab" + i; b.setAttribute("aria-controls", "file");
+  b.innerHTML = `${c.tab}<small>${c.when}</small>`;
+  b.addEventListener("click", () => showCase(i));
+  b.addEventListener("keydown", e => {
+    const k = e.key; if (!["ArrowDown","ArrowUp","ArrowLeft","ArrowRight"].includes(k)) return;
+    e.preventDefault(); const n = (i + (k === "ArrowDown" || k === "ArrowRight" ? 1 : -1) + cases.length) % cases.length; showCase(n, true);
+  });
+  tabsEl.appendChild(b);
+});
+showCase(0);
+
+const work = [
+  ["work-bci-summit.jpg", "Hybrid summit announcement, New York"],
+  ["work-ai-panel.jpg", "Panel banner: AI/ML ethics and strategy"],
+  ["work-roundtable.jpg", "Roundtable speaker lineup"],
+  ["work-speaker.jpg", "Individual speaker card"],
+  ["work-brochure.jpg", "Brochures and flyers"],
+  ["work-report.jpg", "Report and data layout"],
+  ["work-whitepaper.jpg", "White paper design"],
+  ["work-social.jpg", "Social media posts"],
+  ["work-photography.jpg", "Macro photography"]
+];
+const gal = document.getElementById("gallery"), lb = document.getElementById("lightbox");
+work.forEach(([src, cap]) => {
+  const b = document.createElement("button");
+  b.className = "shot";
+  b.innerHTML = `<img src="assets/${src}" alt="${cap}" loading="lazy" width="1200" height="675" decoding="async"><span>${cap}</span>`;
+  b.addEventListener("click", () => {
+    document.getElementById("lb-img").src = "assets/" + src;
+    document.getElementById("lb-img").alt = cap;
+    document.getElementById("lb-cap").textContent = cap;
+    if (lb.showModal) lb.showModal();
+  });
+  gal.appendChild(b);
+});
+lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+
+const quotes = [
+  ["Gerardo", "Thank you! You're the best!", true],
+  ["Maneesh", "Perfect! Great job!", true],
+  ["Gerardo", "Looking forward to connecting for our onboarding session this morning. I really appreciate you taking the initiative to block off time and prepare your own questions. That's exactly the kind of proactive partnership that will make us successful."],
+  ["Toni", "Enlie, thank you so much for all the work you are putting into HubSpot. It is greatly appreciated."],
+  ["Mak", "Looks great. Nice job! Now inform everyone and we are good to go!"],
+  ["Gerardo", "Thank you so much for taking charge today while I am away, I really appreciate it."],
+  ["Maneesh", "Payment has been made. BTW, I heard from Toni-Ann that she was thrilled with the second white paper. Great job! Keep up the good work!"],
+  ["Courtney", "Amazing Enlie!! I'm impressed with what you were able to do."],
+  ["Gerardo", "I love this though! Very thorough, didn't know you could do add-ons with Stripe. Good work on that."],
+  ["Maneesh", "Rest is good to go. Let's ship it! Thank you for the great work."],
+  ["Claudia", "Enlie!! We've reached 15k! Celebrating us! 20k by the end of the week?"],
+  ["Samara", "Thanks Enlie. Happy new gear, grateful for you!"],
+  ["Gerardo", "I appreciate you being so thorough, truly thank you!!"],
+  ["Claudia", "Grateful to have you part of the team."]
+];
+const wall = document.getElementById("wall");
+quotes.forEach(([n, t, big]) => {
+  const m = document.createElement("figure");
+  m.className = "msg" + (big ? " big" : "");
+  m.innerHTML = `<div class="avatar" aria-hidden="true">${n[0]}</div><div><b>${n}</b><p>${t}</p></div>`;
+  wall.appendChild(m);
+});
+
+const jobs = [
+  ["Aug 2025 – now", "Executive Assistant", "ElasticIT · remote", "Right hand to a founder across two businesses and personal life.", true],
+  ["Jul 2025 – Jun 2026", "Senior Executive Assistant", "BACQYARD · remote", "Supported the CEO, principal designers and project manager; streamlined team workflows."],
+  ["Sep 2024 – May 2025", "Workflow Manager & Interim Officer-in-Charge", "Baguio Gas Corporation", "Cut processing time by 60%; led operations through a transition."],
+  ["Nov 2023 – Mar 2025", "Executive/Business Assistant", "Mindfulness Matters, Los Angeles · remote", "Ran the founder's calendar, inbox, travel, clients and presentations."],
+  ["Apr 2023 – Apr 2025", "Executive Assistant & Marketing Analyst", "salesDNA.ai, Palo Alto · remote", "CEO support plus LinkedIn strategy and lead lists for sales."],
+  ["Mar 2021 – May 2024", "Social Media Manager", "The Unconditioned Woman, London · remote", "Helped grow the brand's TikTok from 15K to 30K followers."],
+  ["Apr 2021 – Nov 2022", "Events Manager & Executive Assistant", "BCI Summit, New York · remote", "Hybrid summits for Fortune 500 data executives; 40% fewer missed deadlines."],
+  ["Aug 2019 – Feb 2021", "Office Supervisor", "Joe's Diesel and Calibration Center", "New organizational systems raised record accuracy by 20%."],
+  ["Feb 2018 – Feb 2021", "HR Officer & Workflow Analyst", "Tiong San Gas Center & Baguio Gas Corporation", "Process strategies improved performance by 20%; engagement up 25%."],
+  ["Oct 2016 – Jul 2017", "Visual Editor", "Gate Language Village Academy, Zhuhai, China", "Learning materials that lifted test scores by 10%."],
+  ["2015 – 2018", "Coordinator, Script Writer & Online Tutor", "ABC360, 51Talk and others", "Where it started: coordination, writing and teaching."]
+];
+const tl = document.getElementById("timeline");
+jobs.forEach(([w, r, c, h, now]) => {
+  const li = document.createElement("li"); if (now) li.className = "now";
+  li.innerHTML = `<span class="when">${w}</span><div class="what"><h3>${r}</h3><span class="co">${c}</span><p>${h}</p></div>`;
+  tl.appendChild(li);
+});
+
+document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", () => {
+  const v = b.dataset.copy, done = () => { if (!b.dataset.label) b.dataset.label = b.textContent; const o = b.dataset.label || (b.dataset.label = b.textContent); b.textContent = "Copied"; setTimeout(() => b.textContent = o, 1600); };
+  try { navigator.clipboard.writeText(v).then(done, () => { b.textContent = v; }); } catch (e) { b.textContent = v; }
+}));
+
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return; io.unobserve(e.target);
+    const el = e.target, end = +el.dataset.count, suf = el.dataset.suffix || "", t0 = performance.now();
+    const step = t => { const p = Math.min(1, (t - t0) / 1100); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suf; if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }), { threshold: .6 });
+  document.querySelectorAll("[data-count]").forEach(el => io.observe(el));
+}
+
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+  document.documentElement.classList.add("anim");
+  const R = ".sec-head > *, .skills-intro, .pain, .cases, .skill, .extra, .sys-tabs, .sys:not([hidden]) .tips li, .sys .mock, .sys-cta, .shot, .msg, .about blockquote, .edu, .promise, .about .text > *, .facts li, .timeline li, .kit > *, .letter, .stats .stat, footer > *";
+  const els = [...document.querySelectorAll(R)].filter(el => !el.closest(".hero"));
+  els.forEach(el => { el.classList.add("rv"); const sib = [...el.parentElement.children].filter(x => x.matches(R)); el.style.setProperty("--d", Math.min(sib.indexOf(el), 6) * 0.09 + "s"); });
+  const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); ro.unobserve(e.target); } }), { threshold: .12, rootMargin: "0px 0px -6% 0px" });
+  els.forEach(el => ro.observe(el));
+  document.querySelectorAll(".sys-tabs button").forEach(b => b.addEventListener("click", () => document.querySelectorAll(".sys:not([hidden]) .rv").forEach(x => x.classList.add("in"))));
+  const panel = document.querySelector(".file");
+  if (panel) new MutationObserver(() => { const s = panel.querySelector(".solved"); if (s) { s.classList.remove("pop"); void s.offsetWidth; s.classList.add("pop"); } }).observe(panel, { childList: true });
+}
+</script>
+
+</body>
+</html>
